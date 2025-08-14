@@ -1,0 +1,2512 @@
+{
+  "math": [
+    {
+      "question": "27 + 30 = ?",
+      "answers": [
+        "61",
+        "47",
+        "57",
+        "53"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "31 + 12 = ?",
+      "answers": [
+        "33",
+        "43",
+        "44",
+        "40"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "36 + 35 = ?",
+      "answers": [
+        "68",
+        "81",
+        "74",
+        "71"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "20 + 30 = ?",
+      "answers": [
+        "47",
+        "52",
+        "60",
+        "50"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "37 + 33 = ?",
+      "answers": [
+        "80",
+        "69",
+        "73",
+        "70"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "25 + 31 = ?",
+      "answers": [
+        "56",
+        "60",
+        "53",
+        "46"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "33 + 30 = ?",
+      "answers": [
+        "53",
+        "60",
+        "66",
+        "63"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "25 + 14 = ?",
+      "answers": [
+        "49",
+        "36",
+        "39",
+        "41"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "42 + 19 = ?",
+      "answers": [
+        "61",
+        "58",
+        "64",
+        "71"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "44 + 25 = ?",
+      "answers": [
+        "72",
+        "65",
+        "69",
+        "59"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "8 + 42 = ?",
+      "answers": [
+        "50",
+        "40",
+        "49",
+        "53"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "48 + 38 = ?",
+      "answers": [
+        "84",
+        "86",
+        "87",
+        "96"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "33 + 32 = ?",
+      "answers": [
+        "75",
+        "65",
+        "67",
+        "62"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "32 + 37 = ?",
+      "answers": [
+        "71",
+        "65",
+        "69",
+        "79"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "30 + 38 = ?",
+      "answers": [
+        "65",
+        "68",
+        "78",
+        "70"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "8 + 47 = ?",
+      "answers": [
+        "57",
+        "54",
+        "55",
+        "45"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "28 + 24 = ?",
+      "answers": [
+        "53",
+        "52",
+        "49",
+        "62"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "38 + 26 = ?",
+      "answers": [
+        "68",
+        "62",
+        "64",
+        "54"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "42 + 42 = ?",
+      "answers": [
+        "80",
+        "74",
+        "86",
+        "84"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "47 + 10 = ?",
+      "answers": [
+        "54",
+        "57",
+        "67",
+        "58"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "3 × 3 = ?",
+      "answers": [
+        "9",
+        "12",
+        "6",
+        "-1"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "4 × 3 = ?",
+      "answers": [
+        "8",
+        "24",
+        "16",
+        "12"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "7 × 3 = ?",
+      "answers": [
+        "18",
+        "24",
+        "33",
+        "21"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "11 × 7 = ?",
+      "answers": [
+        "88",
+        "67",
+        "70",
+        "77"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "9 × 14 = ?",
+      "answers": [
+        "116",
+        "140",
+        "112",
+        "126"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "8 × 5 = ?",
+      "answers": [
+        "45",
+        "37",
+        "50",
+        "40"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "6 × 9 = ?",
+      "answers": [
+        "59",
+        "45",
+        "54",
+        "66"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "6 × 4 = ?",
+      "answers": [
+        "34",
+        "20",
+        "24",
+        "28"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "10 × 5 = ?",
+      "answers": [
+        "60",
+        "47",
+        "55",
+        "50"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "3 × 5 = ?",
+      "answers": [
+        "25",
+        "18",
+        "12",
+        "15"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "5 × 6 = ?",
+      "answers": [
+        "27",
+        "35",
+        "30",
+        "42"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "7 × 13 = ?",
+      "answers": [
+        "98",
+        "91",
+        "103",
+        "78"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "14 × 10 = ?",
+      "answers": [
+        "152",
+        "145",
+        "137",
+        "140"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "9 × 8 = ?",
+      "answers": [
+        "82",
+        "72",
+        "63",
+        "80"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "14 × 6 = ?",
+      "answers": [
+        "94",
+        "90",
+        "84",
+        "81"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "70 ÷ 7 = ?",
+      "answers": [
+        "9",
+        "11",
+        "13",
+        "10"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "55 ÷ 5 = ?",
+      "answers": [
+        "13",
+        "16",
+        "10",
+        "11"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "24 ÷ 3 = ?",
+      "answers": [
+        "8",
+        "9",
+        "7",
+        "11"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "72 ÷ 12 = ?",
+      "answers": [
+        "6",
+        "9",
+        "8",
+        "5"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "54 ÷ 6 = ?",
+      "answers": [
+        "12",
+        "9",
+        "8",
+        "10"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "9 ÷ 3 = ?",
+      "answers": [
+        "2",
+        "8",
+        "3",
+        "4"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "64 ÷ 8 = ?",
+      "answers": [
+        "10",
+        "11",
+        "8",
+        "7"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "66 ÷ 6 = ?",
+      "answers": [
+        "11",
+        "14",
+        "13",
+        "10"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "12 ÷ 4 = ?",
+      "answers": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "30 ÷ 6 = ?",
+      "answers": [
+        "5",
+        "10",
+        "4",
+        "6"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "√16 = ?",
+      "answers": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "√25 = ?",
+      "answers": [
+        "7",
+        "4",
+        "6",
+        "5"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "√36 = ?",
+      "answers": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "√49 = ?",
+      "answers": [
+        "7",
+        "9",
+        "8",
+        "6"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "√64 = ?",
+      "answers": [
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "correct": 0
+    }
+  ],
+  "science": [
+    {
+      "question": "What gas do plants release during photosynthesis?",
+      "answers": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "H2O is the chemical formula for?",
+      "answers": [
+        "Water",
+        "Hydrogen",
+        "Ozone",
+        "Ammonia"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "The Earth revolves around the?",
+      "answers": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Venus"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Humans breathe in mainly?",
+      "answers": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What force pulls objects to Earth?",
+      "answers": [
+        "Gravity",
+        "Magnetism",
+        "Friction",
+        "Inertia"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What part of the cell contains DNA?",
+      "answers": [
+        "Nucleus",
+        "Cytoplasm",
+        "Membrane",
+        "Ribosome"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What vitamin do we get from sunlight?",
+      "answers": [
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin B12"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Boiling point of water at sea level (°C)?",
+      "answers": [
+        "100",
+        "90",
+        "80",
+        "120"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Smallest unit of life?",
+      "answers": [
+        "Cell",
+        "Atom",
+        "Molecule",
+        "Organ"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which organ pumps blood?",
+      "answers": [
+        "Heart",
+        "Lungs",
+        "Liver",
+        "Kidney"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What planet is known as the Red Planet?",
+      "answers": [
+        "Mars",
+        "Venus",
+        "Jupiter",
+        "Mercury"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What gas do humans exhale mostly?",
+      "answers": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the chemical symbol for sodium?",
+      "answers": [
+        "Na",
+        "S",
+        "N",
+        "So"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the process of liquid to gas?",
+      "answers": [
+        "Evaporation",
+        "Condensation",
+        "Freezing",
+        "Sublimation"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "How many bones in adult human?",
+      "answers": [
+        "206",
+        "201",
+        "196",
+        "210"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which blood cells fight infection?",
+      "answers": [
+        "White blood cells",
+        "Red blood cells",
+        "Platelets",
+        "Plasma"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Speed needed to orbit Earth is called?",
+      "answers": [
+        "Orbital velocity",
+        "Escape velocity",
+        "Terminal velocity",
+        "Light speed"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which wave needs a medium?",
+      "answers": [
+        "Sound",
+        "Light",
+        "Radio",
+        "X-ray"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the center of an atom?",
+      "answers": [
+        "Nucleus",
+        "Electron",
+        "Proton",
+        "Neutron"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which organ filters blood to make urine?",
+      "answers": [
+        "Kidney",
+        "Liver",
+        "Lungs",
+        "Spleen"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Energy of motion is?",
+      "answers": [
+        "Kinetic",
+        "Potential",
+        "Thermal",
+        "Chemical"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which metal is liquid at room temp?",
+      "answers": [
+        "Mercury",
+        "Iron",
+        "Sodium",
+        "Aluminum"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the powerhouse of the cell?",
+      "answers": [
+        "Mitochondria",
+        "Nucleus",
+        "Golgi",
+        "Chloroplast"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What gas is most abundant in the atmosphere?",
+      "answers": [
+        "Nitrogen",
+        "Oxygen",
+        "Argon",
+        "CO2"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "The process plants use to make food?",
+      "answers": [
+        "Photosynthesis",
+        "Respiration",
+        "Digestion",
+        "Fermentation"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Instrument to measure earthquakes?",
+      "answers": [
+        "Seismograph",
+        "Barometer",
+        "Thermometer",
+        "Hygrometer"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What causes tides?",
+      "answers": [
+        "Moon's gravity",
+        "Sun's heat",
+        "Wind",
+        "Earthquakes"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the pH of neutral water?",
+      "answers": [
+        "7",
+        "0",
+        "14",
+        "5"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the unit of electric current?",
+      "answers": [
+        "Ampere",
+        "Volt",
+        "Ohm",
+        "Watt"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which organ detoxifies chemicals?",
+      "answers": [
+        "Liver",
+        "Kidney",
+        "Pancreas",
+        "Lung"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What part of the eye controls light entry?",
+      "answers": [
+        "Pupil",
+        "Iris",
+        "Lens",
+        "Retina"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which blood type is universal donor?",
+      "answers": [
+        "O negative",
+        "AB positive",
+        "A positive",
+        "B negative"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is Earth's primary greenhouse gas?",
+      "answers": [
+        "Water vapor",
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which planet has the Great Red Spot?",
+      "answers": [
+        "Jupiter",
+        "Saturn",
+        "Mars",
+        "Neptune"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "DNA stands for?",
+      "answers": [
+        "Deoxyribonucleic acid",
+        "Deoxyribogenetic acid",
+        "Dioxyribonucleic acid",
+        "Deoxyribose acid"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What mineral hardens bones and teeth?",
+      "answers": [
+        "Calcium",
+        "Iron",
+        "Sodium",
+        "Potassium"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the SI unit of force?",
+      "answers": [
+        "Newton",
+        "Joule",
+        "Pascal",
+        "Watt"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which element has symbol Fe?",
+      "answers": [
+        "Iron",
+        "Fluorine",
+        "Francium",
+        "Fermium"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What phenomenon splits light into colors?",
+      "answers": [
+        "Dispersion",
+        "Diffraction",
+        "Reflection",
+        "Interference"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which organ produces insulin?",
+      "answers": [
+        "Pancreas",
+        "Liver",
+        "Kidney",
+        "Spleen"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the most common blood cell?",
+      "answers": [
+        "Red blood cell",
+        "White blood cell",
+        "Platelet",
+        "Plasma"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What layer protects Earth from UV?",
+      "answers": [
+        "Ozone layer",
+        "Troposphere",
+        "Ionosphere",
+        "Exosphere"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the largest planet?",
+      "answers": [
+        "Jupiter",
+        "Saturn",
+        "Neptune",
+        "Earth"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the basic unit of heredity?",
+      "answers": [
+        "Gene",
+        "Chromosome",
+        "Protein",
+        "Enzyme"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What type of energy is stored energy?",
+      "answers": [
+        "Potential",
+        "Kinetic",
+        "Thermal",
+        "Nuclear"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which gas is used by plants at night?",
+      "answers": [
+        "Oxygen",
+        "CO2",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is blood's liquid part?",
+      "answers": [
+        "Plasma",
+        "Serum",
+        "Platelets",
+        "Water"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is rusting an example of?",
+      "answers": [
+        "Oxidation",
+        "Reduction",
+        "Distillation",
+        "Sublimation"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What does a barometer measure?",
+      "answers": [
+        "Air pressure",
+        "Humidity",
+        "Temperature",
+        "Wind speed"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What is the freezing point of water (°C)?",
+      "answers": [
+        "0",
+        "-10",
+        "10",
+        "32"
+      ],
+      "correct": 0
+    }
+  ],
+  "english": [
+    {
+      "question": "Which is a noun?",
+      "answers": [
+        "Dog",
+        "Quickly",
+        "Blue",
+        "Run"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which is an adjective?",
+      "answers": [
+        "Blue",
+        "Run",
+        "Table",
+        "Sing"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct spelling:",
+      "answers": [
+        "Receive",
+        "Recieve",
+        "Receeve",
+        "Receiv"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Synonym of 'Big'?",
+      "answers": [
+        "Large",
+        "Small",
+        "Tiny",
+        "Short"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Antonym of 'Hot'?",
+      "answers": [
+        "Cold",
+        "Warm",
+        "Heat",
+        "Boil"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which is a verb?",
+      "answers": [
+        "Sing",
+        "Red",
+        "Book",
+        "Chair"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Plural of 'Child'?",
+      "answers": [
+        "Children",
+        "Childs",
+        "Childes",
+        "Childrens"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which is a pronoun?",
+      "answers": [
+        "They",
+        "Car",
+        "Run",
+        "Happy"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Past tense of 'Go'?",
+      "answers": [
+        "Went",
+        "Goed",
+        "Goes",
+        "Gone"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which is an adverb?",
+      "answers": [
+        "Quickly",
+        "Blue",
+        "Chair",
+        "Table"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Correct article: ___ apple",
+      "answers": [
+        "An",
+        "A",
+        "The",
+        "No article"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Comparative of 'happy'?",
+      "answers": [
+        "Happier",
+        "More happy",
+        "Most happy",
+        "Happiest"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Superlative of 'good'?",
+      "answers": [
+        "Best",
+        "Better",
+        "Goodest",
+        "Most good"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct word: Their/There/They're going home",
+      "answers": [
+        "They're",
+        "Their",
+        "There",
+        "They are"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Countable or uncountable: 'Water'",
+      "answers": [
+        "Uncountable",
+        "Countable",
+        "Both",
+        "Neither"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which is a conjunction?",
+      "answers": [
+        "Because",
+        "Quickly",
+        "Apple",
+        "Green"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Correct preposition: interested ___ music",
+      "answers": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct sentence",
+      "answers": [
+        "She doesn't like coffee.",
+        "She don't like coffee.",
+        "She doesn't likes coffee.",
+        "She not like coffee."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Past participle of 'eat'?",
+      "answers": [
+        "Eaten",
+        "Ate",
+        "Eating",
+        "Eats"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which is a proper noun?",
+      "answers": [
+        "Africa",
+        "continent",
+        "city",
+        "country"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct spelling:",
+      "answers": [
+        "Accommodation",
+        "Accomodation",
+        "Acommodation",
+        "Accommadation"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Synonym of 'Begin'?",
+      "answers": [
+        "Start",
+        "End",
+        "Finish",
+        "Close"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Antonym of 'Early'?",
+      "answers": [
+        "Late",
+        "Soon",
+        "Prompt",
+        "Ahead"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which is an interjection?",
+      "answers": [
+        "Wow!",
+        "Run",
+        "Blue",
+        "City"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct sentence",
+      "answers": [
+        "Its color is blue.",
+        "It's color is blue.",
+        "It color is blue.",
+        "Its' color is blue."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Fill in: He has ___ friends.",
+      "answers": [
+        "many",
+        "much",
+        "little",
+        "few"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Identify the tense: I have finished.",
+      "answers": [
+        "Present perfect",
+        "Past simple",
+        "Present simple",
+        "Future"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Correct question tag: You’re coming, ___?",
+      "answers": [
+        "aren't you",
+        "are you",
+        "isn't you",
+        "won't you"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Gerund example:",
+      "answers": [
+        "Swimming is fun.",
+        "He swim fast.",
+        "Swim fast!",
+        "Swam yesterday."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct word: Affect/Effect",
+      "answers": [
+        "This will affect you.",
+        "This will effect you.",
+        "This will effects you.",
+        "This will affected you."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the comparative: more/er",
+      "answers": [
+        "colder",
+        "more cold",
+        "coldest",
+        "most cold"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Pick the correct: 'fewer' vs 'less'",
+      "answers": [
+        "Fewer apples",
+        "Less apples",
+        "Fewer apple",
+        "Lesser apples"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Passive voice of: They built the house.",
+      "answers": [
+        "The house was built.",
+        "The house is build.",
+        "The house built.",
+        "The house were built."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Reported speech: He said, 'I am tired.'",
+      "answers": [
+        "He said that he was tired.",
+        "He said that he is tired.",
+        "He says he was tired.",
+        "He told he was tired."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct spelling:",
+      "answers": [
+        "Weird",
+        "Wierd",
+        "Weerd",
+        "Weirde"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct: Who/Whom",
+      "answers": [
+        "To whom did you speak?",
+        "To who did you speak?",
+        "Whom you spoke?",
+        "Who you spoke to?"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Article: ___ Himalayas",
+      "answers": [
+        "The",
+        "A",
+        "An",
+        "No article"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Conditional I: If it rains, I ___ home.",
+      "answers": [
+        "will stay",
+        "stay",
+        "stayed",
+        "would stay"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Phrasal verb: 'look up' means",
+      "answers": [
+        "search",
+        "respect",
+        "visit",
+        "improve"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct: 'It's' vs 'Its'",
+      "answers": [
+        "It's raining.",
+        "Its raining.",
+        "Its' raining.",
+        "It is' raining."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Fill in: She is ___ than me.",
+      "answers": [
+        "taller",
+        "more tall",
+        "tallest",
+        "most tall"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the synonym: 'rapid'",
+      "answers": [
+        "quick",
+        "slow",
+        "late",
+        "calm"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the antonym: 'ancient'",
+      "answers": [
+        "modern",
+        "old",
+        "historic",
+        "aged"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Identify sentence type: 'Close the door.'",
+      "answers": [
+        "Imperative",
+        "Interrogative",
+        "Exclamatory",
+        "Declarative"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Correct: fewer/less",
+      "answers": [
+        "less water",
+        "fewer water",
+        "less waters",
+        "fewer milks"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Homophone: pair/pear",
+      "answers": [
+        "I ate a pear.",
+        "I ate a pair.",
+        "I ate a pare.",
+        "I ate a pare."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct spelling:",
+      "answers": [
+        "Necessary",
+        "Neccessary",
+        "Necessay",
+        "Neccesary"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Fill in: I prefer tea ___ coffee.",
+      "answers": [
+        "to",
+        "than",
+        "over than",
+        "with"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Choose the correct tense: She was cooking when I arrived.",
+      "answers": [
+        "Past continuous",
+        "Present continuous",
+        "Past perfect",
+        "Past simple"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which is a collective noun?",
+      "answers": [
+        "Flock",
+        "Bird",
+        "Feather",
+        "Nest"
+      ],
+      "correct": 0
+    }
+  ],
+  "geography": [
+    {
+      "question": "Capital of France?",
+      "answers": [
+        "Paris",
+        "Lyon",
+        "Marseille",
+        "Nice"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which continent is Brazil in?",
+      "answers": [
+        "South America",
+        "Europe",
+        "Africa",
+        "Asia"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Largest ocean?",
+      "answers": [
+        "Pacific",
+        "Atlantic",
+        "Indian",
+        "Arctic"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Mount Everest lies on the border of Nepal and which country?",
+      "answers": [
+        "China",
+        "India",
+        "Bhutan",
+        "Pakistan"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Japan?",
+      "answers": [
+        "Tokyo",
+        "Kyoto",
+        "Osaka",
+        "Nagoya"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "River Nile flows into which sea?",
+      "answers": [
+        "Mediterranean",
+        "Red Sea",
+        "Arabian Sea",
+        "Black Sea"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country has the most population?",
+      "answers": [
+        "India",
+        "USA",
+        "Indonesia",
+        "Brazil"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Sahara Desert is in which continent?",
+      "answers": [
+        "Africa",
+        "Asia",
+        "Australia",
+        "Europe"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Australia?",
+      "answers": [
+        "Canberra",
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which is the smallest country?",
+      "answers": [
+        "Vatican City",
+        "Monaco",
+        "San Marino",
+        "Nauru"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Grand Canyon is in which country?",
+      "answers": [
+        "USA",
+        "Canada",
+        "Mexico",
+        "Peru"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country is an island and a continent?",
+      "answers": [
+        "Australia",
+        "Greenland",
+        "Iceland",
+        "Madagascar"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Canada?",
+      "answers": [
+        "Ottawa",
+        "Toronto",
+        "Vancouver",
+        "Montreal"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which sea separates Europe and Africa near Spain?",
+      "answers": [
+        "Mediterranean",
+        "Baltic",
+        "Black",
+        "Caribbean"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country has the city of Cairo?",
+      "answers": [
+        "Egypt",
+        "Morocco",
+        "Nigeria",
+        "Kenya"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Germany?",
+      "answers": [
+        "Berlin",
+        "Munich",
+        "Frankfurt",
+        "Hamburg"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country has the most islands?",
+      "answers": [
+        "Sweden",
+        "Indonesia",
+        "Philippines",
+        "Norway"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Amazon rainforest is mainly in which country?",
+      "answers": [
+        "Brazil",
+        "Peru",
+        "Colombia",
+        "Venezuela"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country is known as the Land of the Rising Sun?",
+      "answers": [
+        "Japan",
+        "China",
+        "Korea",
+        "Thailand"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Italy?",
+      "answers": [
+        "Rome",
+        "Milan",
+        "Florence",
+        "Venice"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which desert is in northern China & Mongolia?",
+      "answers": [
+        "Gobi",
+        "Kalahari",
+        "Patagonian",
+        "Atacama"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which strait separates Asia and North America?",
+      "answers": [
+        "Bering Strait",
+        "Gibraltar",
+        "Bosporus",
+        "Malacca"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Russia?",
+      "answers": [
+        "Moscow",
+        "St Petersburg",
+        "Kazan",
+        "Novosibirsk"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country has the most time zones?",
+      "answers": [
+        "France",
+        "USA",
+        "Russia",
+        "China"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country is both in Europe and Asia?",
+      "answers": [
+        "Turkey",
+        "Spain",
+        "Greece",
+        "Morocco"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Kenya?",
+      "answers": [
+        "Nairobi",
+        "Mombasa",
+        "Kisumu",
+        "Eldoret"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which lake is the largest by area?",
+      "answers": [
+        "Caspian Sea",
+        "Lake Superior",
+        "Lake Victoria",
+        "Lake Baikal"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of India?",
+      "answers": [
+        "New Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Chennai"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which river runs through London?",
+      "answers": [
+        "Thames",
+        "Seine",
+        "Danube",
+        "Rhine"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which cape is the southern tip of Africa?",
+      "answers": [
+        "Cape Agulhas",
+        "Cape Town",
+        "Cape Point",
+        "Cape Verde"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Spain?",
+      "answers": [
+        "Madrid",
+        "Barcelona",
+        "Seville",
+        "Valencia"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country has the city of Istanbul?",
+      "answers": [
+        "Turkey",
+        "Greece",
+        "Bulgaria",
+        "Romania"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which mountain range runs through Italy?",
+      "answers": [
+        "Apennines",
+        "Alps",
+        "Pyrenees",
+        "Carpathians"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of China?",
+      "answers": [
+        "Beijing",
+        "Shanghai",
+        "Shenzhen",
+        "Guangzhou"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country is landlocked?",
+      "answers": [
+        "Bolivia",
+        "Peru",
+        "Chile",
+        "Ecuador"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which river is longest in Africa?",
+      "answers": [
+        "Nile",
+        "Congo",
+        "Niger",
+        "Zambezi"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of South Africa (administrative)?",
+      "answers": [
+        "Pretoria",
+        "Cape Town",
+        "Bloemfontein",
+        "Johannesburg"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country owns Greenland?",
+      "answers": [
+        "Denmark",
+        "Canada",
+        "Norway",
+        "Iceland"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which strait links Mediterranean & Atlantic at Spain?",
+      "answers": [
+        "Gibraltar",
+        "Hormuz",
+        "Dardanelles",
+        "Messina"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Nigeria?",
+      "answers": [
+        "Abuja",
+        "Lagos",
+        "Kano",
+        "Ibadan"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which city is called the Big Apple?",
+      "answers": [
+        "New York",
+        "Los Angeles",
+        "Chicago",
+        "Miami"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country has Angkor Wat?",
+      "answers": [
+        "Cambodia",
+        "Thailand",
+        "Laos",
+        "Vietnam"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Argentina?",
+      "answers": [
+        "Buenos Aires",
+        "Cordoba",
+        "Rosario",
+        "Mendoza"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which ocean is on Africa’s east coast?",
+      "answers": [
+        "Indian",
+        "Atlantic",
+        "Pacific",
+        "Arctic"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country has the city of Athens?",
+      "answers": [
+        "Greece",
+        "Italy",
+        "Turkey",
+        "Bulgaria"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Saudi Arabia?",
+      "answers": [
+        "Riyadh",
+        "Jeddah",
+        "Mecca",
+        "Dammam"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which river flows through Paris?",
+      "answers": [
+        "Seine",
+        "Rhine",
+        "Po",
+        "Elbe"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Ethiopia?",
+      "answers": [
+        "Addis Ababa",
+        "Gondar",
+        "Dire Dawa",
+        "Mekelle"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which U.S. state is the Aloha State?",
+      "answers": [
+        "Hawaii",
+        "Florida",
+        "California",
+        "Alaska"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Capital of Mexico?",
+      "answers": [
+        "Mexico City",
+        "Guadalajara",
+        "Monterrey",
+        "Puebla"
+      ],
+      "correct": 0
+    }
+  ],
+  "history": [
+    {
+      "question": "Who was the first President of the USA?",
+      "answers": [
+        "George Washington",
+        "Abraham Lincoln",
+        "John Adams",
+        "Thomas Jefferson"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "In which year did World War II end?",
+      "answers": [
+        "1945",
+        "1944",
+        "1939",
+        "1950"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "The Roman Empire's language was?",
+      "answers": [
+        "Latin",
+        "Greek",
+        "Arabic",
+        "Hebrew"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who discovered penicillin?",
+      "answers": [
+        "Alexander Fleming",
+        "Marie Curie",
+        "Louis Pasteur",
+        "Edward Jenner"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which wall fell in 1989?",
+      "answers": [
+        "Berlin Wall",
+        "Great Wall",
+        "Hadrian's Wall",
+        "Wailing Wall"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was known as the Maid of Orléans?",
+      "answers": [
+        "Joan of Arc",
+        "Cleopatra",
+        "Boudicca",
+        "Catherine"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which empire built Machu Picchu?",
+      "answers": [
+        "Inca",
+        "Aztec",
+        "Maya",
+        "Olmec"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who led India to independence with non-violence?",
+      "answers": [
+        "Mahatma Gandhi",
+        "Nehru",
+        "Patel",
+        "Bose"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was the British PM during most of WWII?",
+      "answers": [
+        "Winston Churchill",
+        "Neville Chamberlain",
+        "Clement Attlee",
+        "Harold Macmillan"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "When did the Titanic sink?",
+      "answers": [
+        "1912",
+        "1910",
+        "1914",
+        "1905"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "answers": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raphael",
+        "Donatello"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Where did the Renaissance begin?",
+      "answers": [
+        "Italy",
+        "France",
+        "England",
+        "Germany"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which war was between North and South in the US?",
+      "answers": [
+        "Civil War",
+        "WWI",
+        "War of 1812",
+        "Revolutionary War"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was the first man on the Moon?",
+      "answers": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which country was formerly called Persia?",
+      "answers": [
+        "Iran",
+        "Iraq",
+        "Syria",
+        "Turkey"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which dynasty built much of the Great Wall?",
+      "answers": [
+        "Ming",
+        "Qin",
+        "Han",
+        "Tang"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote 'The Republic'?",
+      "answers": [
+        "Plato",
+        "Aristotle",
+        "Socrates",
+        "Homer"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What was the Black Death?",
+      "answers": [
+        "Plague",
+        "Famine",
+        "War",
+        "Flood"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which empire used samurai?",
+      "answers": [
+        "Japan",
+        "China",
+        "Mongol",
+        "Korean"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was Cleopatra?",
+      "answers": [
+        "Queen of Egypt",
+        "Roman Empress",
+        "Greek Goddess",
+        "Queen of Persia"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who discovered America in 1492 (for Europe)?",
+      "answers": [
+        "Christopher Columbus",
+        "Magellan",
+        "Cook",
+        "Vespucci"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What city did the US drop an atomic bomb on first?",
+      "answers": [
+        "Hiroshima",
+        "Nagasaki",
+        "Tokyo",
+        "Osaka"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was known as the Sun King?",
+      "answers": [
+        "Louis XIV",
+        "Louis XVI",
+        "Henry VIII",
+        "Charles II"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What revolution began in 1917?",
+      "answers": [
+        "Russian Revolution",
+        "French Revolution",
+        "Industrial Revolution",
+        "Cultural Revolution"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which treaty ended WWI?",
+      "answers": [
+        "Treaty of Versailles",
+        "Treaty of Paris",
+        "Treaty of Vienna",
+        "Treaty of Tordesillas"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which ancient civilization built pyramids at Giza?",
+      "answers": [
+        "Egyptians",
+        "Romans",
+        "Greeks",
+        "Phoenicians"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was the first Emperor of Rome?",
+      "answers": [
+        "Augustus",
+        "Julius Caesar",
+        "Nero",
+        "Tiberius"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which explorer first circumnavigated the globe?",
+      "answers": [
+        "Magellan's expedition",
+        "Columbus",
+        "Cook",
+        "Vasco da Gama"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What ship carried the Pilgrims to America?",
+      "answers": [
+        "Mayflower",
+        "Santa Maria",
+        "Endeavour",
+        "Beagle"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was the first female Prime Minister of UK?",
+      "answers": [
+        "Margaret Thatcher",
+        "Theresa May",
+        "Indira Gandhi",
+        "Golda Meir"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which war started in 1914?",
+      "answers": [
+        "World War I",
+        "World War II",
+        "Korean War",
+        "Vietnam War"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What was the Cold War mainly between?",
+      "answers": [
+        "USA and USSR",
+        "USA and Germany",
+        "China and Japan",
+        "UK and France"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was South Africa's first Black president?",
+      "answers": [
+        "Nelson Mandela",
+        "Thabo Mbeki",
+        "Jacob Zuma",
+        "Desmond Tutu"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which document was signed in 1215 in England?",
+      "answers": [
+        "Magna Carta",
+        "Bill of Rights",
+        "Petition of Right",
+        "Act of Union"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was known as the Iron Lady?",
+      "answers": [
+        "Margaret Thatcher",
+        "Indira Gandhi",
+        "Angela Merkel",
+        "Golda Meir"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which ancient city was buried by Vesuvius?",
+      "answers": [
+        "Pompeii",
+        "Athens",
+        "Rome",
+        "Carthage"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was the leader of Nazi Germany?",
+      "answers": [
+        "Adolf Hitler",
+        "Joseph Stalin",
+        "Benito Mussolini",
+        "Franco"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which war was fought 1950–1953?",
+      "answers": [
+        "Korean War",
+        "Vietnam War",
+        "Gulf War",
+        "Falklands War"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "When did the French Revolution begin?",
+      "answers": [
+        "1789",
+        "1776",
+        "1815",
+        "1804"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who unified Germany in 19th century?",
+      "answers": [
+        "Otto von Bismarck",
+        "Kaiser Wilhelm II",
+        "Hitler",
+        "Frederick II"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which empire used hieroglyphics?",
+      "answers": [
+        "Egyptian",
+        "Roman",
+        "Greek",
+        "Assyrian"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was the first human in space?",
+      "answers": [
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "Valentina Tereshkova",
+        "John Glenn"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which battle ended Napoleon's rule in 1815?",
+      "answers": [
+        "Waterloo",
+        "Trafalgar",
+        "Austerlitz",
+        "Leipzig"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What was the transatlantic trade of enslaved people called?",
+      "answers": [
+        "Triangular Trade",
+        "Silk Road",
+        "Columbian Exchange",
+        "Marshall Plan"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who was the English king with six wives?",
+      "answers": [
+        "Henry VIII",
+        "Henry VII",
+        "Edward VI",
+        "Charles I"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Where was the ancient city-state of Sparta?",
+      "answers": [
+        "Greece",
+        "Egypt",
+        "Persia",
+        "Rome"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which civilization built Machu Picchu?",
+      "answers": [
+        "Inca",
+        "Maya",
+        "Aztec",
+        "Olmec"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Who wrote the 'I Have a Dream' speech?",
+      "answers": [
+        "Martin Luther King Jr.",
+        "Malcolm X",
+        "JFK",
+        "Rosa Parks"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "What empire was ruled by Genghis Khan?",
+      "answers": [
+        "Mongol Empire",
+        "Ottoman Empire",
+        "Roman Empire",
+        "Persian Empire"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Which wall divided Berlin 1961–1989?",
+      "answers": [
+        "Berlin Wall",
+        "Iron Curtain",
+        "Hadrian's Wall",
+        "Maginot Line"
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Golden Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="Quiz_Favicon.png" type="image/x-icon">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='24' fill='%23222222'/%3E%3Ctext x='50%25' y='58%25' dominant-baseline='middle' text-anchor='middle' font-size='76' fill='%23d4af37' font-family='Segoe UI, Arial'%3F%3EQ%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="app">
+    <section id="start-screen" class="card">
+      <h1 class="title">Golden Quiz</h1>
+      <p class="subtitle">Choose a subject below. Each round contains <strong>50 questions</strong>.</p>
+      <div class="categories">
+        <button class="chip" data-category="math">📐 Math</button>
+        <button class="chip" data-category="science">🔬 Science</button>
+        <button class="chip" data-category="english">📚 English</button>
+        <button class="chip" data-category="geography">🌍 Geography</button>
+        <button class="chip" data-category="history">🏛 World History</button>
+      </div>
+      <footer class="note">Theme: Gold &amp; Black • Built for keyboard &amp; mobile</footer>
+    </section>
+
+    <section id="quiz-screen" class="card hidden">
+      <header class="quizbar">
+        <div class="left">
+          <span id="category-label" class="pill">Category</span>
+          <span id="progress" class="muted">Q 1 / 50</span>
+        </div>
+        <div class="right">
+          <span id="timer" class="timer">⏳ 15s</span>
+        </div>
+      </header>
+
+      <h2 id="question-text" class="question">Question text</h2>
+      <div id="answers" class="answers"></div>
+
+      <div class="controls">
+        <button id="next-btn" class="btn primary" disabled>Next</button>
+        <button id="quit-btn" class="btn ghost">Quit</button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="card hidden">
+      <h2 class="title small">Round Complete</h2>
+      <p id="scoreline" class="bigscore">You scored 0 / 50</p>
+      <div class="stats">
+        <div><span id="correct-count" class="statnum">0</span><span class="statlbl">Correct</span></div>
+        <div><span id="wrong-count" class="statnum">0</span><span class="statlbl">Wrong</span></div>
+        <div><span id="time-used" class="statnum">0s</span><span class="statlbl">Time</span></div>
+      </div>
+      <div class="controls">
+        <button id="replay-btn" class="btn primary">Replay Category</button>
+        <button id="home-btn" class="btn ghost">Choose Another Subject</button>
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
